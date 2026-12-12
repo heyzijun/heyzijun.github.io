@@ -2,13 +2,17 @@
 
 我参考了 [Noniv/atlantis](https://github.com/Noniv/atlantis) 项目，以相同的artstyle.md、prompt.txt和concept-art里的概念图为参考，尝试通过 Codex 使用 GPT-6.2 Astra 尝试复现原作的三维城景。整个过程历时十余小时。场景虽可以运行，但在我的MacBook 上，实时漫游仍有明显卡顿。复现的场景和原作有所差距。模型差异或许是其中一个因素，但我对三维场景的构图、材质和实时渲染的经验不足，在生成过程中给出的反馈也有限。
 
-[体验 Atlantis](../../public/portfolio/atlantis/index.html) · [观看 Atlantis 自动巡航](../../public/portfolio/atlantis/auto-tour.mp4)
+<video controls playsinline preload="none" aria-label="Atlantis自动巡航演示" src="./auto-tour.mp4"></video>
+
+<a href="./index.html" target="_blank" rel="noopener">体验 Atlantis ↗</a>
 
 <h2 id="bagua-city">八卦港城</h2>
 
 随后，我用 GPT 从 `artstyle.md` 和 `prompt.txt` 中提炼出一份模板，生成六张中式建筑参考图，再沿用类似流程创建了第二个三维城景「八卦港城」。视频记录了页面加载和完整的自动巡航过程。
 
-[体验八卦港城](../../public/portfolio/bagua-city/index.html) · [观看八卦港城自动巡航](../../public/portfolio/bagua-city/auto-tour.mp4)
+<video controls playsinline preload="none" aria-label="八卦港城自动巡航演示" src="../bagua-city/auto-tour.mp4"></video>
+
+<a href="../bagua-city/index.html" target="_blank" rel="noopener">体验八卦港城 ↗</a>
 
 
 ## 「一句话生成」与原型的边界

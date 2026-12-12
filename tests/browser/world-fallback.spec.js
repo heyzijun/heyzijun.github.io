@@ -6,8 +6,8 @@ test('world remains usable when randomUUID is unavailable on local HTTP', async 
   await page.goto('/?seed=0');
   await expect(page.locator('.celestial-gate')).toHaveCount(4);
   await expect(page.getByRole('alert')).toBeHidden();
-  await page.getByRole('link', { name: '随笔', exact: true }).click();
-  await expect(page.getByRole('region', { name: '随笔', exact: true })).toBeVisible();
+  await page.locator('.celestial-gate[href="#notes"]').click();
+  await expect(page.getByRole('region', { name: '心得', exact: true })).toBeVisible();
 });
 
 for (const resource of ['world-scene', 'world-view']) {
@@ -42,7 +42,7 @@ test('graphics failure keeps a static keyboard-accessible home and explains unav
   const notes = home.getByRole('link', { name: '心得', exact: true });
   await notes.focus();
   await page.keyboard.press('Enter');
-  await expect(page.getByRole('region', { name: '随笔', exact: true })).toBeVisible();
+  await expect(page.getByRole('region', { name: '心得', exact: true })).toBeVisible();
   await page.keyboard.press('Escape');
   await page.keyboard.press('Shift+G');
   await expect(page.getByRole('dialog')).toContainText('当前图形功能不可用，暂时无法开始游戏');

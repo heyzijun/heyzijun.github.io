@@ -60,7 +60,14 @@ test("production artifact exposes only the world homepage", async () => {
   const title = journalSource.split("\n")[0].slice(2)
     .replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
   assert.ok(journal.includes(`<h1>${title}</h1>`));
-  assert.match(journal, /href="\.\/index\.html"/);
-  assert.match(journal, /href="\.\/auto-tour\.mp4"/);
+  assert.match(journal, /href="\/#notes"/);
+  for (const directory of [".", "../bagua-city"]) {
+    assert.ok(journal.includes(`src="${directory}/auto-tour.mp4"`));
+    assert.ok(journal.includes(`href="${directory}/index.html" target="_blank" rel="noopener"`));
+    const base = new URL("portfolio/atlantis/", buildRoot);
+    await access(new URL(`${directory}/auto-tour.mp4`, base));
+    await access(new URL(`${directory}/index.html`, base));
+  }
+  assert.equal((journal.match(/<video controls\b/g) ?? []).length, 2);
   await assert.rejects(access(new URL("portfolio/atlantis/log.md", buildRoot)), { code: "ENOENT" });
 });

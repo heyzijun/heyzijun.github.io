@@ -5,7 +5,7 @@ for (const seed of [0, 4]) {
     await page.goto(`/?seed=${seed}`);
     const stage = page.locator('.celestial-stage');
     await expect(stage).toBeVisible();
-    for (const [name, hash, title] of [['关于我', 'about', '关于我'], ['职业历程', 'career', '职业历程'], ['作品集', 'work', '作品'], ['随笔', 'notes', '随笔']]) {
+    for (const [name, hash, title] of [['关于我', 'about', '关于我'], ['职业历程', 'career', '职业历程'], ['作品集', 'work', '作品'], ['心得', 'notes', '心得']]) {
       const entrance = stage.getByRole('link', { name, exact: true });
       await entrance.focus();
       await expect(entrance.locator('.orb-caption')).toBeVisible();

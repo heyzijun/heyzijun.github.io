@@ -87,16 +87,6 @@
 .work-listing { padding: 14px 0; border-bottom: 1px solid #ffffff1a; }
 .work-listing .work-meta > span { color: #e2e7e1; font-size: 15px; }
 .work-listing p { margin: 8px 0 0; color: #a6b7bd; font-size: 12px; }
-.work-listing article h3 { margin-top: 0; }
-.work-video {
-  display: block;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  margin: 12px 0;
-  background: #101517;
-  border-radius: 6px;
-}
-.work-links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .work-item summary { cursor: pointer; list-style: none; }
 .work-item summary::-webkit-details-marker { display: none; }
 .work-meta { display: flex; justify-content: space-between; color: #a6b7bd; font-size: 11px; }

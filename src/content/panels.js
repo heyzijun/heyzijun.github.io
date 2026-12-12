@@ -1,41 +1,14 @@
 export const readingPanels = {
-  notes: { title: '随笔', content: `
-    <h3>还没有发布的随笔</h3>
-    <p>这里将记录技术思考、学习过程、创作体验与日常感悟。</p>
-    <p>先从作品中了解我的工程实践。</p>
+  notes: { title: '心得', content: `
+    <article aria-labelledby="atlantis-journal-title">
+      <h3 id="atlantis-journal-title">Atlantis 札记：原型生成之后</h3>
+      <p>记录用 AI Agent 制作 Atlantis 和八卦港城两个三维场景的过程，以及实际漫游体验如何帮助明确需求、推动原型迭代。</p>
+      <p><a href="/portfolio/atlantis/log.html" hreflang="zh-CN">阅读创作日志</a></p>
+    </article>
     <p><a href="#work">浏览作品</a></p>` },
   work: { title: '作品', content: `
     <p class="directory-intro">实践出真知，在项目中打磨架构，以工程创造价值。</p>
     <ul class="work-directory">
-      <li class="work-listing">
-        <article aria-labelledby="atlantis-title">
-          <h3 id="atlantis-title">Atlantis · 城市漫游</h3>
-          <p>参考 Noniv/atlantis，借助 ChatGPT 6.2 Astra 制作的程序化三维城景。可自由飞行，也可沿预设路线自动巡航。</p>
-          <video class="work-video" controls playsinline preload="none" aria-label="Atlantis 自动巡航演示">
-            <source src="/portfolio/atlantis/auto-tour.mp4" type="video/mp4">
-          </video>
-          <div class="work-links">
-            <a href="/portfolio/atlantis/log.html" hreflang="zh-CN">阅读创作日志</a>
-            <a href="/portfolio/atlantis/index.html" target="_blank" rel="noopener">打开交互预览 ↗</a>
-            <a href="/portfolio/atlantis/auto-tour.mp4" target="_blank" rel="noopener">打开演示视频 ↗</a>
-            <a href="https://github.com/Noniv/atlantis" target="_blank" rel="noopener"><span>参考项目</span> ↗</a>
-          </div>
-        </article>
-      </li>
-      <li class="work-listing">
-        <article aria-labelledby="bagua-city-title">
-          <h3 id="bagua-city-title">八卦港城 · 自由漫游</h3>
-          <p>沿用 Atlantis 实验中的提示词模板，以六张中式建筑参考图生成的三维港城。</p>
-          <video class="work-video" controls playsinline preload="none" aria-label="八卦港城自动巡航演示">
-            <source src="/portfolio/bagua-city/auto-tour.mp4" type="video/mp4">
-          </video>
-          <div class="work-links">
-            <a href="/portfolio/bagua-city/index.html" target="_blank" rel="noopener">打开交互预览 ↗</a>
-            <a href="/portfolio/bagua-city/auto-tour.mp4" target="_blank" rel="noopener">打开演示视频 ↗</a>
-            <a href="/portfolio/atlantis/log.html#bagua-city" hreflang="zh-CN">阅读创作日志</a>
-          </div>
-        </article>
-      </li>
       <li><details class="work-item">
         <summary>
           <span class="work-meta"><span class="work-featured">精选作品</span><time datetime="2019">2019</time></span>

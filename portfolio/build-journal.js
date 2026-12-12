@@ -1,25 +1,14 @@
 import { readFileSync } from 'node:fs';
-import { posix } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { Marked } from 'marked';
+import { marked } from 'marked';
 
 const source = new URL('./atlantis/log.md', import.meta.url);
 const template = new URL('./atlantis/log.template.html', import.meta.url);
 const output = 'portfolio/atlantis/log.html';
 
-const markdown = new Marked({
-  walkTokens(token) {
-    const assetPrefix = '../../public/';
-    if (token.type === 'link' && token.href.startsWith(assetPrefix)) {
-      const relative = posix.relative(posix.dirname(output), token.href.slice(assetPrefix.length));
-      token.href = relative.startsWith('../') ? relative : './' + relative;
-    }
-  },
-});
-
 function renderJournal() {
   const content = readFileSync(source, 'utf8');
-  const tokens = markdown.lexer(content);
+  const tokens = marked.lexer(content);
   const heading = tokens[0];
   if (heading?.type !== 'heading' || heading.depth !== 1) {
     throw new Error('The Atlantis journal must begin with a level-one heading.');
@@ -30,7 +19,7 @@ function renderJournal() {
     .replaceAll('>', '&gt;');
   return readFileSync(template, 'utf8')
     .replace('{{title}}', () => title)
-    .replace('{{journal}}', () => markdown.parse(content));
+    .replace('{{journal}}', () => marked.parse(content));
 }
 
 export function portfolioJournal() {

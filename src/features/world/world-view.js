@@ -11,7 +11,7 @@ const gates = [
   { id: 'about', name: '关于我', subtitle: 'IDENTITY' },
   { id: 'career', name: '职业历程', subtitle: 'CHRONICLE' },
   { id: 'work', name: '作品集', subtitle: 'CREATION' },
-  { id: 'notes', name: '随笔', subtitle: 'THOUGHTS' },
+  { id: 'notes', name: '心得', subtitle: 'THOUGHTS' },
 ];
 
 // A shared focus and Kepler's period ratio give the composition a planetary rhythm.

@@ -17,7 +17,7 @@ for (const locale of ['en-US', 'zh-CN', 'zh-TW', 'fr-FR']) {
       await expect(page.locator('#career-panel-title')).toBeVisible();
       await expect(page.locator('.career-timeline')).toContainText(chinese ? '来往' : 'Laiwang');
       await page.locator('nav a[href="#notes"]').click();
-      await expect(page.locator('#notes-panel-title')).toHaveText(chinese ? '随笔' : 'Notes');
+      await expect(page.locator('#notes-panel-title')).toHaveText(chinese ? '心得' : 'Notes');
       await page.locator('nav a[href="#work"]').click();
       await page.locator('.work-item summary').click();
       await page.locator('.work-preview-link').click();
