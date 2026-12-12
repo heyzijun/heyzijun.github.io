@@ -6,9 +6,10 @@ docs/
 test-results/
 playwright-report/
 
-# Keep documentation local except the public entry points.
+# Keep documentation local except the public entry points and published journal.
 *.md
 *.mdx
 *.rst
 !/README.md
 !/AGENTS.md
+!/portfolio/atlantis/log.md

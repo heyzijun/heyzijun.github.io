@@ -55,4 +55,12 @@ test("production artifact exposes only the world homepage", async () => {
   assert.match(stylesheet, /pointer-events:none/);
   assert.match(stylesheet, /@keyframes/);
   await access(new URL(".nojekyll", buildRoot));
+  const journalSource = await readFile(new URL("portfolio/atlantis/log.md", projectRoot), "utf8");
+  const journal = await readFile(new URL("portfolio/atlantis/log.html", buildRoot), "utf8");
+  const title = journalSource.split("\n")[0].slice(2)
+    .replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+  assert.ok(journal.includes(`<h1>${title}</h1>`));
+  assert.match(journal, /href="\.\/index\.html"/);
+  assert.match(journal, /href="\.\/auto-tour\.mp4"/);
+  await assert.rejects(access(new URL("portfolio/atlantis/log.md", buildRoot)), { code: "ENOENT" });
 });

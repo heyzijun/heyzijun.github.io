@@ -1,5 +1,15 @@
 // Exact source strings keep the Chinese copy alongside its existing markup.
 export const english = {
+  'Atlantis · 城市漫游': 'Atlantis · City Flythrough',
+  '参考 Noniv/atlantis，借助 ChatGPT 6.2 Astra 制作的程序化三维城景。可自由飞行，也可沿预设路线自动巡航。': 'A procedural 3D city built with ChatGPT 6.2 Astra, inspired by Noniv/atlantis. Fly freely or take an automated tour.',
+  'Atlantis 自动巡航演示': 'Atlantis automated tour',
+  '八卦港城 · 自由漫游': 'Bagua Harbor City · Free Flight',
+  '沿用 Atlantis 实验中的提示词模板，以六张中式建筑参考图生成的三维港城。': 'A 3D harbor city generated using the prompt template from the Atlantis experiment and six reference images of Chinese architecture.',
+  '八卦港城自动巡航演示': 'Bagua Harbor City automated tour',
+  '打开交互预览 ↗': 'Open interactive preview ↗',
+  '打开演示视频 ↗': 'Open demo video ↗',
+  '阅读创作日志': 'Read project journal (Chinese)',
+  '参考项目': 'Reference project',
   '软件工程 · 持续探索': 'Software engineering · Continuous exploration',
   '软件工程 · 成长路径': 'Software engineering · A path of growth',
   '三击一下': 'Triple tap',

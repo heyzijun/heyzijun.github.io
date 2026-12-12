@@ -49,6 +49,9 @@ export function mountReadingPanels(container) {
     const next = panels.get(route);
     const previous = active;
     for (const entry of panels.values()) entry.panel.hidden = entry !== next;
+    if (previous && (previous !== next || preview)) {
+      for (const video of previous.panel.querySelectorAll('video')) video.pause();
+    }
     for (const [link, current] of [[home, !route], [about, route === '#about' || route === '#career'], [work, route === '#work'], [notes, route === '#notes']]) {
       link.classList.toggle('is-current', current);
       if (current) link.setAttribute('aria-current', 'page');
