@@ -2,7 +2,7 @@ export const readingPanels = {
   notes: { title: '心得', content: `
     <article aria-labelledby="atlantis-journal-title">
       <h3 id="atlantis-journal-title">Atlantis 札记：原型生成之后</h3>
-      <p>记录用 AI Agent 制作 Atlantis 和八卦港城两个三维场景的过程，以及实际漫游体验如何帮助明确需求、推动原型迭代。</p>
+      <p>记录用 AI Agent 制作 Atlantis、八卦港城和望海城三个三维场景的过程，以及实际漫游体验如何帮助明确需求、推动原型迭代。</p>
       <p><a href="/portfolio/atlantis/log.html" hreflang="zh-CN">阅读创作日志</a></p>
     </article>
     <p><a href="#work">浏览作品</a></p>` },

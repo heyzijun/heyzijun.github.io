@@ -15,6 +15,14 @@
 <a href="../bagua-city/index.html" target="_blank" rel="noopener">体验八卦港城 ↗</a>
 
 
+<h2 id="wanghai-city">望海城</h2>
+
+在前两次实验之后，我尝试通过 Codex 使用 GPT‑6.3 Astra 生成新的三维场景「望海城」。下方的视频记录了完整巡航，并展示了沿途的风景。也可以打开交互页面，自由探索城内和周边地形。
+
+<video controls playsinline preload="none" aria-label="望海城完整巡航与风景" src="../wanghai-city/auto-tour.mp4"></video>
+
+<a href="../wanghai-city/index.html" target="_blank" rel="noopener">体验望海城 ↗</a>
+
 ## 「一句话生成」与原型的边界
 
 网上常见以「一句话生成」为标题的演示。这样的表述容易吸引注意，但仅凭一条指令和最终成品，很难了解过程中用了哪些参考资料、经历了多少轮试错，又有多少工作依赖人工判断。由此推断同样的方法能在实际项目中走多远，依据仍然有限。

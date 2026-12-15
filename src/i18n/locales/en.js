@@ -1,7 +1,7 @@
 // Exact source strings keep the Chinese copy alongside its existing markup.
 export const english = {
   'Atlantis 札记：原型生成之后': 'Atlantis Journal: After the Prototype',
-  '记录用 AI Agent 制作 Atlantis 和八卦港城两个三维场景的过程，以及实际漫游体验如何帮助明确需求、推动原型迭代。': 'How I built Atlantis and Bagua Harbor City with an AI agent, and how exploring both scenes helped clarify requirements and refine the prototypes.',
+  '记录用 AI Agent 制作 Atlantis、八卦港城和望海城三个三维场景的过程，以及实际漫游体验如何帮助明确需求、推动原型迭代。': 'How I built Atlantis, Bagua Harbor City, and Wanghai City with an AI agent, and how exploring the scenes helped clarify requirements and refine the prototypes.',
   '阅读创作日志': 'Read project journal (Chinese)',
   '软件工程 · 持续探索': 'Software engineering · Continuous exploration',
   '软件工程 · 成长路径': 'Software engineering · A path of growth',
