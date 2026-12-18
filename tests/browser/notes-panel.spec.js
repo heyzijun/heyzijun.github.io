@@ -11,6 +11,7 @@ test('notes entrances show the project journal summary with shared navigation', 
   await expect(notes).toBeVisible();
   await expect(page).toHaveURL(/#notes$/);
   await expect(notes.getByRole('heading', { name: 'Atlantis 札记：原型生成之后' })).toBeVisible();
+  await expect(notes.getByRole('link', { name: '阅读风蚀谷创作日志' })).toHaveAttribute('href', '/portfolio/bloom-trail/log.html');
   await expect(notes.getByText(/记录用 AI Agent 制作 Atlantis、八卦港城和望海城/)).toBeVisible();
   await expect(notes.getByRole('link', { name: '阅读创作日志' })).toHaveAttribute('href', '/portfolio/atlantis/log.html');
   const nav = page.getByRole('navigation');

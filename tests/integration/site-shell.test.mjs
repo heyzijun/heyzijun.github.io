@@ -55,6 +55,15 @@ test("production artifact exposes only the world homepage", async () => {
   assert.match(stylesheet, /pointer-events:none/);
   assert.match(stylesheet, /@keyframes/);
   await access(new URL(".nojekyll", buildRoot));
+  const bloom = new URL("portfolio/bloom-trail/", buildRoot);
+  const bloomJournal = await readFile(new URL("log.html", bloom), "utf8");
+  assert.match(bloomJournal, /<h1>风蚀谷/);
+  assert.ok(bloomJournal.includes('src="./demo.mp4"'));
+  assert.ok(bloomJournal.includes('href="./index.html"'));
+  await access(new URL("demo.mp4", bloom));
+  await access(new URL("index.html", bloom));
+  await assert.rejects(access(new URL("log.md", bloom)), { code: "ENOENT" });
+
   const journalSource = await readFile(new URL("portfolio/atlantis/log.md", projectRoot), "utf8");
   const journal = await readFile(new URL("portfolio/atlantis/log.html", buildRoot), "utf8");
   const title = journalSource.split("\n")[0].slice(2)

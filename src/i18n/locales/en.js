@@ -1,5 +1,8 @@
 // Exact source strings keep the Chinese copy alongside its existing markup.
 export const english = {
+  '风蚀谷：让走过的沙地长出花草': 'Bloom Trail: Growing Flowers in My Footsteps',
+  '用 AI 仿制涂鸦生绿植的效果。角色停下后，绿带还要铺多久？光是这几秒，就反复调了好几轮。': 'I used AI to recreate a brushstroke that sprouts plants. How long should the green trail keep spreading after I stop? Those few seconds took several rounds of tuning.',
+  '阅读风蚀谷创作日志': 'Read the Bloom Trail journal (Chinese)',
   'Atlantis 札记：原型生成之后': 'Atlantis Journal: After the Prototype',
   '记录用 AI Agent 制作 Atlantis、八卦港城和望海城三个三维场景的过程，以及实际漫游体验如何帮助明确需求、推动原型迭代。': 'How I built Atlantis, Bagua Harbor City, and Wanghai City with an AI agent, and how exploring the scenes helped clarify requirements and refine the prototypes.',
   '阅读创作日志': 'Read project journal (Chinese)',

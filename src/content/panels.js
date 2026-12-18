@@ -1,5 +1,10 @@
 export const readingPanels = {
   notes: { title: '心得', content: `
+    <article aria-labelledby="bloom-trail-journal-title">
+      <h3 id="bloom-trail-journal-title">风蚀谷：让走过的沙地长出花草</h3>
+      <p>用 AI 仿制涂鸦生绿植的效果。角色停下后，绿带还要铺多久？光是这几秒，就反复调了好几轮。</p>
+      <p><a href="/portfolio/bloom-trail/log.html" hreflang="zh-CN">阅读风蚀谷创作日志</a></p>
+    </article>
     <article aria-labelledby="atlantis-journal-title">
       <h3 id="atlantis-journal-title">Atlantis 札记：原型生成之后</h3>
       <p>记录用 AI Agent 制作 Atlantis、八卦港城和望海城三个三维场景的过程，以及实际漫游体验如何帮助明确需求、推动原型迭代。</p>
